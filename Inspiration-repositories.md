@@ -1,1 +1,1 @@
-Welcome to the tibia-vue wiki!
+https://github.com/krtr/TibiaJS
